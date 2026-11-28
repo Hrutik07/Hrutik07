@@ -17,17 +17,18 @@ I am an aspiring Data Analyst with a strong foundation in Python, SQL, Power BI,
 ## 🛠️ Tech I Use
 
 - **Programming:** Python, SQL
-- **Data Analysis:** Pandas, NumPy, MS Excel
+- **Data Analysis:** Pandas, NumPy, Matplotlib, seaborn, MS Excel
 - **Data Visualization:** Power BI
 - **Business Intelligence:** Power Query, DAX, Data Modeling, KPI Reporting, Interactive Dashboards
-- **Database:** PostgreSQL
-- **Developer Tools:** Git, GitHub, Visual Studio Code, Jupyter Notebook
-- **Operating System:** Linux
+- **Developer Tools:** Git, GitHub, Visual Studio Code, Jupyter Notebook, Google Colab
+- **Operating System:** Linux, Windows 
 - **Other:** Prompt Engineering
 
 ---
 
 ## 🚀 Projects
+
+**###♨️ shopsmart-ecommerce-sales-analysis**
 
 ### 📊 E-commerce Sales Analysis Dashboard
 
