@@ -31,10 +31,10 @@ I am an aspiring Data Analyst with a strong foundation in Python, SQL, Power BI,
 ### ♨️ [ShopSmart India: E-commerce Sales Analysis](https://github.com/Hrutik07/shopsmart-ecommerce-sales-analysis)
 End-to-end analysis of 5,000 orders using Python, SQL Server and Power BI.
 
-### 📊 [E-commerce Sales Analysis Dashboard](https://github.com/Hrutik07/your-repo-name)
+### 📊 [E-commerce Sales Analysis Dashboard](https://github.com/Hrutik07/Manufacturing-production-analytics)
 Interactive 4-page Power BI dashboard with KPI cards, slicers and map visuals.
 
-### 🏭 [Manufacturing Production Analytics](https://github.com/Hrutik07/your-repo-name)
+### 🏭 [Manufacturing Production Analytics](https://github.com/Hrutik07/Manufacturing-production-analytics)
 Production performance analysis in PostgreSQL using JOIN, GROUP BY and subqueries.
 
 ---
